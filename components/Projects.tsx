@@ -8,9 +8,9 @@ function cn(...inputs: (string | undefined | null | false)[]) {
 const projects = [
   {
     title: "Career AI Analyzer",
-    description: "AI-powered tool to analyze resumes, GitHub, and LinkedIn profiles for job readiness.",
+    description: "An intelligent platform that analyzes resumes and GitHub/LinkedIn profiles to assess job readiness and provide personalized upskilling roadmaps.",
+    image: "/career-ai.png",
     link: "#",
-    image: "/career-ai.jpg",
   },
 ];
 
